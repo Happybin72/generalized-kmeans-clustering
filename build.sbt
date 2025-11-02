@@ -59,6 +59,11 @@
 // Spark version (override with -Dspark.version=3.5.1)
 val sparkVersion = sys.props.getOrElse("spark.version", "3.5.1")
 
+libraryDependencies ++= Seq(
+  "org.apache.spark" %% "spark-sql"   % "3.5.1",
+  "org.apache.spark" %% "spark-mllib" % "3.5.1"
+)
+
 // Spark dependencies (Provided for deployment, available for compile/test)
 libraryDependencies ++= Seq(
   "org.apache.spark" %% "spark-core" % sparkVersion % "provided",
